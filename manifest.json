@@ -1,0 +1,15 @@
+{
+    "name": "block-break.jwb-tutantxamon",
+    "description": "Block Break - an another clone of Block Blast game and Blockerino Twin",
+    "architecture": "@CLICK_ARCH@",
+    "title": "Block Break",
+    "hooks": {
+        "block-break": {
+            "apparmor": "block-break.apparmor",
+            "desktop":  "block-break.desktop"
+        }
+    },
+    "version": "0.1",
+    "maintainer": "JasonWalt Bab@ <jasonwaltbaba.knyaz@gmail.com>",
+    "framework" : "@CLICK_FRAMEWORK@"
+}

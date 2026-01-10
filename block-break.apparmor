@@ -1,0 +1,12 @@
+{
+    "template": "ubuntu-webapp",
+    "policy_groups": [
+        "webview",
+        "audio",
+        "keep-display-on",
+        "content_exchange",
+        "content_exchange_source",
+        "networking"
+    ],
+    "policy_version": 20.04
+}

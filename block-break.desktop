@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Name=Block Break
+Exec=webapp-container --app-id="block-break.jwb-tutantxamon" $@ www/index.html
+Keywords=Tutanthxamon;Block Blast;Game;Games;Block Break;
+Icon=assets/logo.png
+X-Lomiri-Splash-Image=assets/logo.png
+X-Lomiri-Splash-Color=#1da052
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true
+X-Lomiri-Default-Department-ID=games
